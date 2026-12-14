@@ -35,4 +35,4 @@ Suba também o backend (`npm run dev` na pasta da API).
 4. Abra no celular e use **Adicionar à tela inicial** / **Instalar app**.
    Para validar: Chrome → F12 → aba **Lighthouse** → categoria *Progressive Web App*.
 
-> Se alterar arquivos do front, aumente `VERSAO` em `sw.js` para os usuários receberem a atualização.
+> Se alterar arquivos do front, aumente `VERSAO` em `sw.js` para os usuários receberem a atualização. :)
